@@ -1,0 +1,1520 @@
+{
+  "learned_categories": {
+    "amazon order": "Rent"
+  },
+  "advice_history": [
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -18137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -16137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -16137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -16137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -16137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -16137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3137,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -2925,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3925,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -4925,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3925,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -2925,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3409,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -2909,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3409,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -2409,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Recoverable",
+      "gap": 591,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Recoverable",
+      "gap": 1591,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Recoverable",
+      "gap": 591,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Savings goal at risk",
+      "gap": 7591,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Savings goal at risk",
+      "gap": 14591,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -3409,
+      "top_cut": "Dining"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -974,
+      "top_cut": "Other"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Recoverable",
+      "gap": 26,
+      "top_cut": "Other"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "On track",
+      "gap": -974,
+      "top_cut": "Other"
+    }
+  ],
+  "activity_log": [
+    {
+      "time": "2026-12-02 22:26:23",
+      "type": "expense",
+      "detail": "Added Rs 250 'hh' -> Other"
+    },
+    {
+      "time": "2026-12-02 22:26:30",
+      "type": "expense",
+      "detail": "Added Rs 250 'hh' -> Other | ALERT: Possible duplicate charge (same date, merchant and amount)"
+    },
+    {
+      "time": "2026-12-02 22:26:35",
+      "type": "learning",
+      "detail": "'Amazon order' re-labelled as Rent (4 transactions)"
+    },
+    {
+      "time": "2026-12-03 10:59:43",
+      "type": "reset",
+      "detail": "Agent reset to original data (sample)"
+    },
+    {
+      "time": "2026-12-03 10:59:56",
+      "type": "reset",
+      "detail": "Agent reset to original data (sample)"
+    },
+    {
+      "time": "2026-12-03 12:09:03",
+      "type": "import",
+      "detail": "screenshot scan: added 5 expenses (Rs 1,258), 0 duplicates skipped, 0 flagged unusual"
+    }
+  ],
+  "user_expenses": [
+    {
+      "date": "2026-12-02",
+      "description": "hh",
+      "amount": 250.0
+    },
+    {
+      "date": "2026-12-02",
+      "description": "hh",
+      "amount": 250.0
+    }
+  ],
+  "snapshot": {
+    "source": "sample",
+    "rows": [
+      {
+        "date": "2026-06-02",
+        "description": "Rent to landlord",
+        "amount": 9000.0,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-06-03",
+        "description": "Zepto vegetables",
+        "amount": 557.34,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-06-03",
+        "description": "Rapido auto",
+        "amount": 206.45,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-04",
+        "description": "Amazon order",
+        "amount": 940.25,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-06-05",
+        "description": "BESCOM electricity bill",
+        "amount": 924.38,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-06-05",
+        "description": "Dominos pizza",
+        "amount": 287.49,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-06",
+        "description": "Jio broadband recharge",
+        "amount": 799.0,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-06-07",
+        "description": "Netflix subscription",
+        "amount": 499.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-06-07",
+        "description": "Spotify subscription",
+        "amount": 119.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-06-07",
+        "description": "Namma metro",
+        "amount": 161.18,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-10",
+        "description": "Education loan EMI",
+        "amount": 2500.0,
+        "category": "EMI"
+      },
+      {
+        "date": "2026-06-10",
+        "description": "Uber ride",
+        "amount": 182.53,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-11",
+        "description": "Dominos pizza",
+        "amount": 410.18,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-12",
+        "description": "Rapido auto",
+        "amount": 109.31,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-12",
+        "description": "Apollo pharmacy",
+        "amount": 416.28,
+        "category": "Health"
+      },
+      {
+        "date": "2026-06-13",
+        "description": "Starbucks coffee",
+        "amount": 382.22,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-13",
+        "description": "Swiggy dinner",
+        "amount": 243.29,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-13",
+        "description": "Uber ride",
+        "amount": 107.99,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-14",
+        "description": "Starbucks coffee",
+        "amount": 354.47,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-14",
+        "description": "Namma metro",
+        "amount": 134.02,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-15",
+        "description": "Zepto vegetables",
+        "amount": 869.18,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-06-16",
+        "description": "Dominos pizza",
+        "amount": 316.01,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-16",
+        "description": "Rapido auto",
+        "amount": 118.06,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-19",
+        "description": "DMart groceries",
+        "amount": 962.57,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-06-19",
+        "description": "Starbucks coffee",
+        "amount": 251.26,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-19",
+        "description": "BookMyShow concert",
+        "amount": 281.71,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-06-21",
+        "description": "Zepto vegetables",
+        "amount": 847.48,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-06-22",
+        "description": "Swiggy dinner",
+        "amount": 307.64,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-22",
+        "description": "Zomato lunch",
+        "amount": 349.24,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-22",
+        "description": "Petrol fuel",
+        "amount": 161.61,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-23",
+        "description": "Petrol fuel",
+        "amount": 181.56,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-24",
+        "description": "Swiggy dinner",
+        "amount": 265.53,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-06-24",
+        "description": "Rapido auto",
+        "amount": 160.93,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-24",
+        "description": "Uber ride",
+        "amount": 153.38,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-27",
+        "description": "Rapido auto",
+        "amount": 177.16,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-06-28",
+        "description": "Starbucks coffee",
+        "amount": 291.83,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-01",
+        "description": "Zepto vegetables",
+        "amount": 821.3,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "Rent to landlord",
+        "amount": 9000.0,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "PVR movie",
+        "amount": 485.69,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-07-03",
+        "description": "Rapido auto",
+        "amount": 169.99,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-03",
+        "description": "Myntra clothes",
+        "amount": 892.95,
+        "category": "Shopping"
+      },
+      {
+        "date": "2026-07-04",
+        "description": "Starbucks coffee",
+        "amount": 332.68,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-05",
+        "description": "BESCOM electricity bill",
+        "amount": 946.9,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-07-06",
+        "description": "Jio broadband recharge",
+        "amount": 799.0,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-07-06",
+        "description": "Petrol fuel",
+        "amount": 120.29,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-07",
+        "description": "Netflix subscription",
+        "amount": 499.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-07-07",
+        "description": "Spotify subscription",
+        "amount": 119.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-07-07",
+        "description": "Zepto vegetables",
+        "amount": 680.01,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-07-07",
+        "description": "Zomato lunch",
+        "amount": 313.62,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-08",
+        "description": "Rapido auto",
+        "amount": 192.02,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-09",
+        "description": "Myntra clothes",
+        "amount": 1680.53,
+        "category": "Shopping"
+      },
+      {
+        "date": "2026-07-10",
+        "description": "Education loan EMI",
+        "amount": 2500.0,
+        "category": "EMI"
+      },
+      {
+        "date": "2026-07-10",
+        "description": "Swiggy dinner",
+        "amount": 289.46,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-11",
+        "description": "Petrol fuel",
+        "amount": 83.87,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "Dominos pizza",
+        "amount": 267.05,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "Steam game",
+        "amount": 585.92,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-07-14",
+        "description": "Zomato lunch",
+        "amount": 312.12,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-15",
+        "description": "Apollo pharmacy",
+        "amount": 546.33,
+        "category": "Health"
+      },
+      {
+        "date": "2026-07-16",
+        "description": "DMart groceries",
+        "amount": 780.65,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-07-17",
+        "description": "Rapido auto",
+        "amount": 153.61,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-20",
+        "description": "Petrol fuel",
+        "amount": 132.19,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-21",
+        "description": "Swiggy dinner",
+        "amount": 321.0,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-21",
+        "description": "Namma metro",
+        "amount": 102.5,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-22",
+        "description": "BigBasket groceries",
+        "amount": 969.0,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-07-22",
+        "description": "Starbucks coffee",
+        "amount": 358.96,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-24",
+        "description": "Swiggy dinner",
+        "amount": 359.77,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-24",
+        "description": "Rapido auto",
+        "amount": 161.63,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-26",
+        "description": "Zomato lunch",
+        "amount": 375.24,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-26",
+        "description": "Namma metro",
+        "amount": 171.72,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Swiggy dinner",
+        "amount": 355.72,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Rapido auto",
+        "amount": 131.09,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-07-28",
+        "description": "Starbucks coffee",
+        "amount": 295.25,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-07-28",
+        "description": "Rapido auto",
+        "amount": 103.32,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-01",
+        "description": "Swiggy dinner",
+        "amount": 307.31,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-02",
+        "description": "Rent to landlord",
+        "amount": 9000.0,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-08-03",
+        "description": "Starbucks coffee",
+        "amount": 353.15,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-04",
+        "description": "Namma metro",
+        "amount": 256.42,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-05",
+        "description": "BESCOM electricity bill",
+        "amount": 804.9,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-08-05",
+        "description": "Zepto vegetables",
+        "amount": 697.66,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-08-05",
+        "description": "Petrol fuel",
+        "amount": 228.95,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-06",
+        "description": "Jio broadband recharge",
+        "amount": 799.0,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-08-06",
+        "description": "Uber ride",
+        "amount": 127.25,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-07",
+        "description": "Netflix subscription",
+        "amount": 499.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-08-07",
+        "description": "Spotify subscription",
+        "amount": 119.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-08-08",
+        "description": "Starbucks coffee",
+        "amount": 271.03,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-09",
+        "description": "Uber ride",
+        "amount": 125.04,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-09",
+        "description": "Petrol fuel",
+        "amount": 191.92,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-09",
+        "description": "Rapido auto",
+        "amount": 86.1,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-10",
+        "description": "Education loan EMI",
+        "amount": 2500.0,
+        "category": "EMI"
+      },
+      {
+        "date": "2026-08-10",
+        "description": "BookMyShow concert",
+        "amount": 560.63,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-08-14",
+        "description": "Swiggy dinner",
+        "amount": 149.44,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-15",
+        "description": "Zomato lunch",
+        "amount": 405.28,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-15",
+        "description": "Myntra clothes",
+        "amount": 1265.81,
+        "category": "Shopping"
+      },
+      {
+        "date": "2026-08-16",
+        "description": "Starbucks coffee",
+        "amount": 315.7,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-17",
+        "description": "Dominos pizza",
+        "amount": 254.96,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-18",
+        "description": "DMart groceries",
+        "amount": 816.67,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-08-18",
+        "description": "Rapido auto",
+        "amount": 142.17,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-21",
+        "description": "Namma metro",
+        "amount": 156.51,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-22",
+        "description": "Swiggy dinner",
+        "amount": 479.74,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-23",
+        "description": "BigBasket groceries",
+        "amount": 711.01,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-08-24",
+        "description": "Petrol fuel",
+        "amount": 144.07,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-24",
+        "description": "Apollo pharmacy",
+        "amount": 553.58,
+        "category": "Health"
+      },
+      {
+        "date": "2026-08-26",
+        "description": "Zomato lunch",
+        "amount": 186.03,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-08-26",
+        "description": "Rapido auto",
+        "amount": 117.26,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-27",
+        "description": "Rapido auto",
+        "amount": 196.58,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-08-28",
+        "description": "DMart groceries",
+        "amount": 643.5,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-08-28",
+        "description": "Uber ride",
+        "amount": 101.74,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-01",
+        "description": "Starbucks coffee",
+        "amount": 155.99,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-01",
+        "description": "Uber ride",
+        "amount": 95.78,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-02",
+        "description": "Rent to landlord",
+        "amount": 9000.0,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-09-03",
+        "description": "BigBasket groceries",
+        "amount": 644.78,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-09-03",
+        "description": "Starbucks coffee",
+        "amount": 322.45,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-04",
+        "description": "Zepto vegetables",
+        "amount": 792.52,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-09-04",
+        "description": "Uber ride",
+        "amount": 243.84,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-05",
+        "description": "BESCOM electricity bill",
+        "amount": 914.66,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-09-05",
+        "description": "DMart groceries",
+        "amount": 683.94,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-09-05",
+        "description": "Swiggy dinner",
+        "amount": 327.25,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-06",
+        "description": "Jio broadband recharge",
+        "amount": 799.0,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-09-07",
+        "description": "Netflix subscription",
+        "amount": 499.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-09-07",
+        "description": "Spotify subscription",
+        "amount": 119.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-09-08",
+        "description": "Zomato lunch",
+        "amount": 371.47,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-09",
+        "description": "Dominos pizza",
+        "amount": 319.59,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-09",
+        "description": "Starbucks coffee",
+        "amount": 252.54,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-09",
+        "description": "Namma metro",
+        "amount": 216.87,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-09",
+        "description": "Rapido auto",
+        "amount": 162.12,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-10",
+        "description": "Education loan EMI",
+        "amount": 2500.0,
+        "category": "EMI"
+      },
+      {
+        "date": "2026-09-12",
+        "description": "Petrol fuel",
+        "amount": 200.14,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Swiggy dinner",
+        "amount": 347.01,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Swiggy dinner",
+        "amount": 359.08,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Myntra clothes",
+        "amount": 1022.79,
+        "category": "Shopping"
+      },
+      {
+        "date": "2026-09-18",
+        "description": "Namma metro",
+        "amount": 161.41,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-18",
+        "description": "Croma electronics",
+        "amount": 18500.0,
+        "category": "Shopping"
+      },
+      {
+        "date": "2026-09-19",
+        "description": "Namma metro",
+        "amount": 115.2,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-09-22",
+        "description": "Starbucks coffee",
+        "amount": 249.75,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-22",
+        "description": "Apollo pharmacy",
+        "amount": 383.73,
+        "category": "Health"
+      },
+      {
+        "date": "2026-09-24",
+        "description": "Amazon order",
+        "amount": 1561.76,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-09-24",
+        "description": "PVR movie",
+        "amount": 235.27,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-09-25",
+        "description": "Dominos pizza",
+        "amount": 393.27,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-09-27",
+        "description": "BigBasket groceries",
+        "amount": 1108.55,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-09-28",
+        "description": "Uber ride",
+        "amount": 135.63,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-01",
+        "description": "Swiggy dinner",
+        "amount": 275.57,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-01",
+        "description": "Rapido auto",
+        "amount": 163.06,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-02",
+        "description": "Rent to landlord",
+        "amount": 9000.0,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-10-02",
+        "description": "Myntra clothes",
+        "amount": 676.62,
+        "category": "Shopping"
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Zomato lunch",
+        "amount": 347.32,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "DMart groceries",
+        "amount": 586.34,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "BESCOM electricity bill",
+        "amount": 815.01,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "Starbucks coffee",
+        "amount": 289.91,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "Starbucks coffee",
+        "amount": 210.01,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "Starbucks coffee",
+        "amount": 298.69,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Jio broadband recharge",
+        "amount": 799.0,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Netflix subscription",
+        "amount": 499.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Spotify subscription",
+        "amount": 119.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Dominos pizza",
+        "amount": 466.95,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Uber ride",
+        "amount": 228.67,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Steam game",
+        "amount": 402.85,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-10-08",
+        "description": "DMart groceries",
+        "amount": 1169.39,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-10-09",
+        "description": "DMart groceries",
+        "amount": 718.47,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Education loan EMI",
+        "amount": 2500.0,
+        "category": "EMI"
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Namma metro",
+        "amount": 200.64,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-14",
+        "description": "Uber ride",
+        "amount": 290.7,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-17",
+        "description": "Swiggy dinner",
+        "amount": 241.05,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-19",
+        "description": "Apollo pharmacy",
+        "amount": 405.25,
+        "category": "Health"
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Dominos pizza",
+        "amount": 226.27,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Swiggy dinner",
+        "amount": 2650.0,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-23",
+        "description": "Rapido auto",
+        "amount": 167.59,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-23",
+        "description": "Petrol fuel",
+        "amount": 165.82,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "Dominos pizza",
+        "amount": 382.19,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "Steam game",
+        "amount": 495.44,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-10-26",
+        "description": "Uber ride",
+        "amount": 209.56,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Zepto vegetables",
+        "amount": 1181.66,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Rapido auto",
+        "amount": 111.85,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "Namma metro",
+        "amount": 150.0,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-02",
+        "description": "Rent to landlord",
+        "amount": 9000.0,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-11-02",
+        "description": "Swiggy dinner",
+        "amount": 179.46,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-02",
+        "description": "Amazon order",
+        "amount": 1293.6,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-11-03",
+        "description": "Amazon order",
+        "amount": 835.03,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-11-04",
+        "description": "BigBasket groceries",
+        "amount": 1070.72,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-11-05",
+        "description": "BESCOM electricity bill",
+        "amount": 876.63,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-11-05",
+        "description": "Zomato lunch",
+        "amount": 458.19,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Jio broadband recharge",
+        "amount": 799.0,
+        "category": "Utilities"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Starbucks coffee",
+        "amount": 293.24,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-07",
+        "description": "Netflix subscription",
+        "amount": 499.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-11-07",
+        "description": "Spotify subscription",
+        "amount": 119.0,
+        "category": "Subscriptions"
+      },
+      {
+        "date": "2026-11-09",
+        "description": "Uber ride",
+        "amount": 91.08,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-10",
+        "description": "Education loan EMI",
+        "amount": 2500.0,
+        "category": "EMI"
+      },
+      {
+        "date": "2026-11-10",
+        "description": "Zomato lunch",
+        "amount": 389.11,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Uber ride",
+        "amount": 2100.0,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Uber ride",
+        "amount": 2100.0,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Zepto vegetables",
+        "amount": 894.4,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Starbucks coffee",
+        "amount": 459.51,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-14",
+        "description": "Starbucks coffee",
+        "amount": 386.24,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-15",
+        "description": "Zepto vegetables",
+        "amount": 814.47,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Starbucks coffee",
+        "amount": 325.32,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "PVR movie",
+        "amount": 220.87,
+        "category": "Entertainment"
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Petrol fuel",
+        "amount": 99.31,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Namma metro",
+        "amount": 186.54,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-19",
+        "description": "Apollo pharmacy",
+        "amount": 430.44,
+        "category": "Health"
+      },
+      {
+        "date": "2026-11-20",
+        "description": "Petrol fuel",
+        "amount": 187.54,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-21",
+        "description": "Zomato lunch",
+        "amount": 315.09,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-21",
+        "description": "Namma metro",
+        "amount": 140.47,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-21",
+        "description": "Namma metro",
+        "amount": 146.65,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-22",
+        "description": "Zepto vegetables",
+        "amount": 812.2,
+        "category": "Groceries"
+      },
+      {
+        "date": "2026-11-23",
+        "description": "Dominos pizza",
+        "amount": 366.61,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-24",
+        "description": "Zomato lunch",
+        "amount": 414.19,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-25",
+        "description": "Zomato lunch",
+        "amount": 3100.0,
+        "category": "Dining"
+      },
+      {
+        "date": "2026-11-27",
+        "description": "Petrol fuel",
+        "amount": 124.09,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-11-27",
+        "description": "Rapido auto",
+        "amount": 181.88,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-12-01",
+        "description": "Namma metro",
+        "amount": 192.09,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-12-01",
+        "description": "Rapido auto",
+        "amount": 176.21,
+        "category": "Transport"
+      },
+      {
+        "date": "2026-12-02",
+        "description": "Rent to landlord",
+        "amount": 9000.0,
+        "category": "Rent"
+      },
+      {
+        "date": "2026-12-02",
+        "description": "Anita Rajan X Rose",
+        "amount": 275.0,
+        "category": "Other"
+      },
+      {
+        "date": "2026-12-02",
+        "description": "Binu Samuel X Rose",
+        "amount": 246.0,
+        "category": "Other"
+      },
+      {
+        "date": "2026-12-02",
+        "description": "Catherine Mary X Rose",
+        "amount": 274.0,
+        "category": "Other"
+      },
+      {
+        "date": "2026-12-02",
+        "description": "David Joseph X Rose",
+        "amount": 213.0,
+        "category": "Other"
+      },
+      {
+        "date": "2026-12-02",
+        "description": "Esther Grace X Rose",
+        "amount": 250.0,
+        "category": "Other"
+      }
+    ]
+  }
+}
